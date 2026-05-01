@@ -26,7 +26,7 @@ public class User {
     private Role role;
 
     @Column(name = "is_verified", columnDefinition = "TINYINT(1) DEFAULT 0")
-    private Boolean isVerified = false;
+    private Boolean verified = false;
 
     private String languages;
     private String experience;
